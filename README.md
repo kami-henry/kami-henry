@@ -1,5 +1,3 @@
-![Kami Henry Banner](./assets/banner.png)
-
 # Kami Henry
 
 **Independent Software Engineer · Biomedical & Edge Telemetry DSP Simulation · Acoustic Diagnostics**
